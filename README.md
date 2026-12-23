@@ -120,3 +120,21 @@ We adhere to a strict standard of high-precision, continuous execution. When con
 ## 📄 License
 
 This project is proprietary and confidential. Unauthorized copying, distribution, or modification is strictly prohibited.
+
+## Architecture
+
+Deal and expense requests have separate controllers. Use the currency tests to check display thresholds without starting the API or sending data to Gemini.
+
+```mermaid
+flowchart TD
+    n0["React dashboard"] --> n1["API client"] --> n2["Express routes"] --> n3["Controllers"] --> n4["Database"]
+    n3["Controllers"] --> n5["Gemini service"]
+```
+
+### Run tests
+
+Use Node.js 22.16 or later with TypeScript support.
+
+```sh
+node --experimental-strip-types --test currency.test.mjs
+```

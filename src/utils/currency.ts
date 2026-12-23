@@ -1,14 +1,3 @@
-/**
- * Utility functions for Indian Rupee (INR) currency formatting
- * supporting Lakhs (L) and Crores (Cr) compact display formats.
- */
-
-/**
- * Formats a raw number as a standard Indian Rupee currency string.
- *
- * @param {number} value Numeric monetary value in ₹.
- * @returns {string} Formatted currency string (e.g. ₹25,00,000).
- */
 export function formatINR(value: number): string {
   if (isNaN(value)) return '₹0';
   return new Intl.NumberFormat('en-IN', {
@@ -18,12 +7,6 @@ export function formatINR(value: number): string {
   }).format(value);
 }
 
-/**
- * Formats a monetary value into compact Indian Lakhs (L) and Crores (Cr) format.
- *
- * @param {number} value Numeric monetary value in ₹.
- * @returns {string} Compact formatted string (e.g., ₹25 Lakhs, ₹1.5 Cr).
- */
 export function formatLakhsCrores(value: number): string {
   if (isNaN(value) || value === 0) return '₹0';
   const absVal = Math.abs(value);
@@ -44,12 +27,6 @@ export function formatLakhsCrores(value: number): string {
   return formatINR(value);
 }
 
-/**
- * Formats a monetary value with both full standard format and compact Lakhs/Crores notation.
- *
- * @param {number} value Numeric monetary value in ₹.
- * @returns {string} Combined format string (e.g. ₹25,00,000 (₹25 Lakhs)).
- */
 export function formatIndianFullWithCompact(value: number): string {
   const full = formatINR(value);
   if (Math.abs(value) >= 100000) {
