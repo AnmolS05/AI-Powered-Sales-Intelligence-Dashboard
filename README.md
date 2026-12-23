@@ -1,8 +1,8 @@
 # 💼 CapitalFlow Pro
 
-> **Enterprise Indian Business CRM and AI-Powered Financial Advisor**
+> **Business CRM with optional AI-assisted workflows**
 
-CapitalFlow Pro is a state-of-the-art business management and financial tracking system tailored for enterprise-scale operations. It seamlessly blends robust traditional business tracking (deals and expenses) with next-generation Artificial Intelligence powered by Google's Gemini. This comprehensive suite delivers actionable insights, intelligent automation, and deep financial analytics.
+CapitalFlow Pro combines deal and expense tracking with optional Gemini-assisted summaries and recommendations.
 
 ---
 
